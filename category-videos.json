@@ -22,5 +22,9 @@
   "sports-parents": {
     "url": "https://cdn.openart.ai/openart-ai/production/2026-11/create-video/5B6G3vx06rLckNJy6v8K/cgt-20261114051606-y8uct_1794604620596_66b28885.mp4",
     "poster": "https://cdn.openart.ai/openart/thumbnail/production/2026-11/create-video/5B6G3vx06rLckNJy6v8K/cgt-20261114051606-y8uct_1794604620596_66b28885_1794604625565_0313f22d.webp"
+  },
+  "mind-first": {
+    "url": "/media/mind-first-yoga.mp4?v=2",
+    "poster": "/media/mind-first-yoga.jpg?v=2"
   }
 }

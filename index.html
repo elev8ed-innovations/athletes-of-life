@@ -535,7 +535,7 @@ footer{background:var(--ink);padding:32px 48px;display:flex;align-items:center;j
   .aol-entry-bridge p{max-width:540px;margin:0 auto 26px;color:var(--ink3);font-size:14px;line-height:1.75}
   .aol-founder-cue{display:inline-flex;align-items:center;gap:12px;padding:10px 0;color:var(--gold);text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;border-bottom:1px solid var(--gold-bdr);transition:color .2s ease,border-color .2s ease}
   .aol-founder-cue:hover{color:var(--gold-l);border-color:var(--gold-l)}
-  .aol-founder-cue::after{content:"↓";font-size:18px;line-height:1;transition:transform .2s ease}
+  .aol-founder-cue::after{content:"";font-size:18px;line-height:1;transition:transform .2s ease}
   .aol-founder-cue:hover::after{transform:translateY(3px)}
   .aol-welcome .btn-gold{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:14px 21px;border-radius:0;background:var(--gold);color:#101915;text-decoration:none;font-size:10px;letter-spacing:.14em;text-transform:uppercase}
   .aol-welcome{padding:88px clamp(24px,7vw,105px);background:#18231e;color:var(--ink)}
@@ -551,7 +551,7 @@ footer{background:var(--ink);padding:32px 48px;display:flex;align-items:center;j
   @media(prefers-reduced-motion:reduce){#portal{transition:none}#portal .portal-ui{animation:none}#portal::after{display:none}}
 </style>
 <link rel="stylesheet" href="/assets/entry-video.css">
-<link rel="stylesheet" href="/category-videos.css"><link rel="stylesheet" href="/visual-polish.css"></head>
+<link rel="stylesheet" href="/category-videos.css?v=mind-first-2"><link rel="stylesheet" href="/visual-polish.css"></head>
 <body class="entry-locked">
 <div id="portal" role="region" aria-label="Athletes of Life entrance">
   <div class="portal-video-stage" aria-hidden="true"><video id="portal-video" src="/assets/entry-video.mp4" muted loop playsinline preload="metadata" poster="/assets/entry-video-poster.jpg" disablepictureinpicture></video></div>
@@ -561,7 +561,7 @@ footer{background:var(--ink);padding:32px 48px;display:flex;align-items:center;j
     <div class="portal-eyebrow" data-en="BUILT BY AN ATHLETE · FOR WHAT COMES NEXT" data-es="CREADO POR UN ATLETA · PARA LO QUE SIGUE">BUILT BY AN ATHLETE · FOR WHAT COMES NEXT</div>
     <h1 class="portal-title" id="portal-title">THE NEXT<br>SEASON</h1>
     <p class="portal-sub" data-en="The game changes. Your drive carries forward." data-es="El juego cambia. Tu impulso sigue.">The game changes. Your drive carries forward.</p>
-    <button class="enter-btn" id="enterBtn" type="button">ENTER THE ARENA <span aria-hidden="true">→</span></button>
+    <button class="enter-btn" id="enterBtn" type="button">ENTER THE ARENA</button>
   </div>
   <div class="portal-hint"><span class="portal-hint-wide" data-en="PRESS ENTER TO STEP IN" data-es="PRESIONA ENTER PARA ENTRAR">PRESS ENTER TO STEP IN</span><span class="portal-hint-mobile" data-en="TAP TO ENTER" data-es="TOCA PARA ENTRAR">TAP TO ENTER</span></div>
 </div>
@@ -587,7 +587,7 @@ footer{background:var(--ink);padding:32px 48px;display:flex;align-items:center;j
       <span id="lang-label">Español</span>
     </button>
     <a href="/audit/" data-audit-link class="nav-cta"
-       data-en="Free Athlete Audit →" data-es="Diagnóstico Gratis →">Free Athlete Audit →</a>
+       data-en="Free Athlete Audit" data-es="Diagnóstico Gratis">Free Athlete Audit</a>
   </div>
 </nav>
 
@@ -605,8 +605,8 @@ footer{background:var(--ink);padding:32px 48px;display:flex;align-items:center;j
     <h1 id="new-hero-title"><span data-en="The Next" data-es="La Próxima">The Next</span><span data-en="Season" data-es="Temporada">Season</span></h1>
     <p class="aol-hero-sub" data-en="The game changes. Your drive carries forward. Turn the discipline, focus, and competitive edge you built in sport into a business and a life on your terms." data-es="El juego cambia. Tu impulso sigue adelante. Convierte la disciplina, el enfoque y la ventaja competitiva que desarrollaste en el deporte en un negocio y una vida en tus propios términos.">The game changes. Your drive carries forward. Turn the discipline, focus, and competitive edge you built in sport into a business and a life on your terms.</p>
     <div class="aol-hero-actions">
-      <a href="/audit/" data-audit-link class="btn-gold" data-en="Start your free athlete audit →" data-es="Empieza tu diagnóstico gratis →">Start your free athlete audit →</a>
-      <a href="#story" class="btn-outline" data-en="Scroll the story ↓" data-es="Recorre la historia ↓">Scroll the story ↓</a>
+      <a href="/audit/" data-audit-link class="btn-gold" data-en="Start your free athlete audit" data-es="Empieza tu diagnóstico gratis">Start your free athlete audit</a>
+      <a href="#story" class="btn-outline" data-en="Scroll the story" data-es="Recorre la historia">Scroll the story</a>
     </div>
   </div>
   <div class="aol-hero-foot"><span class="aol-scroll-cue" data-en="Scroll to begin" data-es="Desliza para comenzar">Scroll to begin</span><span>ATHLETES OF LIFE · 01 / 05</span></div>
@@ -671,7 +671,7 @@ footer{background:var(--ink);padding:32px 48px;display:flex;align-items:center;j
       <p class="section-eyebrow" data-en="A MESSAGE FROM ANTHONY" data-es="UN MENSAJE DE ANTHONY">A MESSAGE FROM ANTHONY</p>
       <h2 id="aol-welcome-title" data-en="Before the next play." data-es="Antes de la siguiente jugada.">Before the next play.</h2>
       <p data-en="I built this from 15 years of professional basketball around the world. Watch my welcome, then start with the free athlete audit." data-es="Construí esto después de 15 años de baloncesto profesional alrededor del mundo. Mira mi bienvenida y empieza con el diagnóstico gratis para atletas.">I built this from 15 years of professional basketball around the world. Watch my welcome, then start with the free athlete audit.</p>
-      <a href="/audit/" data-audit-link class="btn-gold" data-en="Start the Free Athlete Audit →" data-es="Empieza el Diagnóstico Gratis →">Start the Free Athlete Audit →</a>
+      <a href="/audit/" data-audit-link class="btn-gold" data-en="Start the Free Athlete Audit" data-es="Empieza el Diagnóstico Gratis">Start the Free Athlete Audit</a>
     </div>
     <div class="loom-wrap">
       <iframe title="Welcome message from Anthony" src="https://www.loom.com/embed/9ccfb1bc471645e48cb4eee2e18f83ae?hide_owner=true&amp;hide_share=true&amp;hide_title=true&amp;hideEmbedTopBar=true" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
@@ -698,7 +698,7 @@ footer{background:var(--ink);padding:32px 48px;display:flex;align-items:center;j
         <div class="lane-img-overlay"></div>
       </div>
       <div class="lane-body">
-        <div class="lane-arrow">→</div>
+        
         <span class="lane-badge badge-gold" data-en="Division 1 · Live Now" data-es="División 1 · Activo">Division 1 · Live Now</span>
         <h3 class="lane-name" data-en="Athletes" data-es="Atletas">Athletes</h3>
         <p class="lane-desc" data-en="Current, former, and student athletes ready to turn their competitive edge into a digital business or stable career." data-es="Atletas actuales, ex-atletas y universitarios listos para convertir su ventaja competitiva en un negocio digital o carrera estable.">Current, former, and student athletes ready to turn their competitive edge into a digital business or stable career.</p>
@@ -711,7 +711,7 @@ footer{background:var(--ink);padding:32px 48px;display:flex;align-items:center;j
         <div class="lane-img-overlay"></div>
       </div>
       <div class="lane-body">
-        <div class="lane-arrow">→</div>
+        
         <span class="lane-badge badge-green" data-en="Division 2 · Coming Soon" data-es="División 2 · Próximamente">Division 2 · Coming Soon</span>
         <h3 class="lane-name" data-en="Trades Path" data-es="Ruta de Oficios">Trades Path</h3>
         <p class="lane-desc" data-en="Skilled trade workers building toward business ownership — and the landing lane for athletes who want stability and benefits." data-es="Trabajadores de oficios especializados construyendo hacia ser dueños de su negocio — y el carril perfecto para atletas que buscan estabilidad.">Skilled trade workers building toward business ownership — and the landing lane for athletes who want stability and benefits.</p>
@@ -724,7 +724,7 @@ footer{background:var(--ink);padding:32px 48px;display:flex;align-items:center;j
         <div class="lane-img-overlay"></div>
       </div>
       <div class="lane-body">
-        <div class="lane-arrow">→</div>
+        
         <span class="lane-badge badge-teal" data-en="Division 3 · Coming Soon" data-es="División 3 · Próximamente">Division 3 · Coming Soon</span>
         <h3 class="lane-name" data-en="Everyday" data-es="Vida Cotidiana">Everyday</h3>
         <p class="lane-desc" data-en="9-to-5 professionals and service workers ready to step into time and financial freedom. Your transition starts here." data-es="Profesionales y trabajadores listos para dar el paso hacia la libertad financiera y de tiempo. Tu transición comienza aquí.">9-to-5 professionals and service workers ready to step into time and financial freedom. Your transition starts here.</p>
@@ -737,7 +737,7 @@ footer{background:var(--ink);padding:32px 48px;display:flex;align-items:center;j
         <div class="lane-img-overlay"></div>
       </div>
       <div class="lane-body">
-        <div class="lane-arrow">→</div>
+        
         <span class="lane-badge badge-sand" data-en="Division 4 · Coming Soon" data-es="División 4 · Próximamente">Division 4 · Coming Soon</span>
         <h3 class="lane-name" data-en="Golden Age" data-es="Era Dorada">Golden Age</h3>
         <p class="lane-desc" data-en="Adults 55+ exploring digital tools, supplemental income, and new purpose. Your experience is the unfair advantage." data-es="Adultos 55+ explorando herramientas digitales, ingresos adicionales y nuevo propósito. Tu experiencia es la ventaja injusta.">Adults 55+ exploring digital tools, supplemental income, and new purpose. Your experience is the unfair advantage.</p>
@@ -761,13 +761,13 @@ footer{background:var(--ink);padding:32px 48px;display:flex;align-items:center;j
       <div class="coaches-icon icon-gold"><svg class="aol-line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6m4-8v10m8-10v10m4-8v6M8 12h8"/></svg></div>
       <h3 data-en="Coaches &amp; Athletic Trainers" data-es="Entrenadores y Preparadores">Coaches &amp; Athletic Trainers</h3>
       <p data-en="You've spent years developing talent. Now build the business model that captures the value you create. Package your expertise and monetize it — without losing the relationships that matter." data-es="Has pasado años desarrollando talento. Ahora construye el modelo de negocio que capture el valor que creas. Empaqueta tu experiencia y monetízala — sin perder las relaciones que importan.">You've spent years developing talent. Now build the business model that captures the value you create. Package your expertise and monetize it — without losing the relationships that matter.</p>
-      <a href="#contact" class="btn-outline" style="display:inline-flex;align-items:center;gap:7px;text-decoration:none;padding:11px 22px;font-size:13px;" data-en="Connect with Anthony →" data-es="Conecta con Anthony →">Connect with Anthony →</a>
+      <a href="#contact" class="btn-outline" style="display:inline-flex;align-items:center;gap:7px;text-decoration:none;padding:11px 22px;font-size:13px;" data-en="Connect with Anthony" data-es="Conecta con Anthony">Connect with Anthony</a>
     </div>
     <div class="coaches-card">
       <div class="coaches-icon icon-green"><svg class="aol-line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6m4-8v10m8-10v10m4-8v6M8 12h8"/></svg></div>
       <h3 data-en="Sports Parents" data-es="Padres de Atletas">Sports Parents</h3>
       <p data-en="Preparing your child for the business of sport — NIL, personal branding, and life beyond the game — is the investment no agency makes for you. Get the roadmap that helps your athlete build an identity bigger than any team." data-es="Preparar a tu hijo para el negocio del deporte — NIL, marca personal y vida después del juego — es la inversión que ninguna agencia hace por ti. Obtén el mapa que ayuda a tu atleta a construir una identidad más grande que cualquier equipo.">Preparing your child for the business of sport — NIL, personal branding, and life beyond the game — is the investment no agency makes for you. Get the roadmap that helps your athlete build an identity bigger than any team.</p>
-      <a href="/audit/" data-audit-link class="btn-outline" style="display:inline-flex;align-items:center;gap:7px;text-decoration:none;padding:11px 22px;font-size:13px;" data-en="Start the Assessment →" data-es="Inicia el Diagnóstico →">Start the Assessment →</a>
+      <a href="/audit/" data-audit-link class="btn-outline" style="display:inline-flex;align-items:center;gap:7px;text-decoration:none;padding:11px 22px;font-size:13px;" data-en="Start the Assessment" data-es="Inicia el Diagnóstico">Start the Assessment</a>
     </div>
   </div>
 </section>
@@ -794,11 +794,11 @@ footer{background:var(--ink);padding:32px 48px;display:flex;align-items:center;j
       <div class="mental-pillars">
         <div class="pillar"><div class="pillar-icon"><svg class="aol-line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17l5-5 4 3 7-10M15 5h5v5"/></svg></div><h4 data-en="During Competition" data-es="Durante la Competencia">During Competition</h4><p data-en="Pressure, identity, performance anxiety. Tools to perform when it counts most." data-es="Presión, identidad, ansiedad. Herramientas para rendir cuando más importa.">Pressure, identity, performance anxiety. Tools to perform when it counts most.</p></div>
         <div class="pillar"><div class="pillar-icon"><svg class="aol-line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17l5-5 4 3 7-10M15 5h5v5"/></svg></div><h4 data-en="After the Game Ends" data-es="Después del Retiro">After the Game Ends</h4><p data-en="Identity transition, loss of purpose, re-entry. The exit is the hardest play." data-es="Transición de identidad, pérdida de propósito, reintegración. El retiro es la jugada más difícil.">Identity transition, loss of purpose, re-entry. The exit is the hardest play.</p></div>
-        <div class="pillar"><div class="pillar-icon"><svg class="aol-line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17l5-5 4 3 7-10M15 5h5v5"/></svg></div><h4 data-en="High-Stakes Business" data-es="Negocios de Alto Riesgo">High-Stakes Business</h4><p data-en="Burnout, decision fatigue, isolation at the top. Elite operators need elite mental tools." data-es="Agotamiento, fatiga de decisiones, aislamiento en la cima. Los operadores de élite necesitan herramientas mentales de élite.">Burnout, decision fatigue, isolation at the top. Elite operators need elite mental tools.</p></div>
-        <div class="pillar"><div class="pillar-icon"><svg class="aol-line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17l5-5 4 3 7-10M15 5h5v5"/></svg></div><h4 data-en="Life Transitions" data-es="Transiciones de Vida">Life Transitions</h4><p data-en="Career pivots, major changes, rebuilding. Navigate every transition with clarity." data-es="Cambios de carrera, transformaciones importantes, reconstrucción. Navega cada transición con claridad.">Career pivots, major changes, rebuilding. Navigate every transition with clarity.</p></div>
+        <div class="pillar"><div class="pillar-icon"><svg class="aol-line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17l5-5 4 3 7-10M15 5h5v5"/></svg></div><h4 data-en="High-Stakes Business" data-es="Negocios de Alto Riesgo">High-Stakes Business</h4><p data-en="Burnout, decision fatigue, isolation at the top. Support for the pressures of leading a business." data-es="Agotamiento, fatiga de decisiones, aislamiento en la cima. Apoyo para las presiones de dirigir un negocio.">Burnout, decision fatigue, isolation at the top. Support for the pressures of leading a business.</p></div>
+        <div class="pillar"><div class="pillar-icon"><svg class="aol-line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17l5-5 4 3 7-10M15 5h5v5"/></svg></div><h4 data-en="Life Transitions" data-es="Transiciones de Vida">Life Transitions</h4><p data-en="Support through career changes, new routines, and starting over." data-es="Apoyo durante cambios de carrera, nuevas rutinas y nuevos comienzos.">Support through career changes, new routines, and starting over.</p></div>
       </div>
       <div style="margin-top:32px">
-        <a href="https://athletesmindfirst.netlify.app" target="_blank" class="btn-gold" style="display:inline-flex;align-items:center;gap:7px;text-decoration:none;background:var(--gold);color:#fff;padding:13px 26px;font-size:14px;border-radius:100px" data-en="Learn About Mind First →" data-es="Conoce Mente Primero →">Learn About Mind First →</a>
+        <a href="https://athletesmindfirst.netlify.app" target="_blank" class="btn-gold" style="display:inline-flex;align-items:center;gap:7px;text-decoration:none;background:var(--gold);color:#fff;padding:13px 26px;font-size:14px;border-radius:100px" data-en="Learn About Mind First" data-es="Conoce Mente Primero">Learn About Mind First</a>
       </div>
     </div>
   </div>
@@ -826,7 +826,7 @@ footer{background:var(--ink);padding:32px 48px;display:flex;align-items:center;j
         <li id="pf5"><span class="chk"></span><span data-en="Core Business Frameworks" data-es="Marcos de Negocio Fundamentales">Core Business Frameworks</span></li>
         <li id="pf6"><span class="chk"></span><span data-en="Community Access" data-es="Acceso a la Comunidad">Community Access</span></li>
       </ul>
-      <div class="price-cta"><button class="btn-p btn-p-outline" onclick="openAudit('_blank')" data-en="Start Free →" data-es="Empieza Gratis →">Start Free →</button></div>
+      <div class="price-cta"><button class="btn-p btn-p-outline" onclick="openAudit('_blank')" data-en="Start Free" data-es="Empieza Gratis">Start Free</button></div>
     </div>
     <div class="price-card featured">
       <div class="feat-label">MOST POPULAR</div>
@@ -842,21 +842,21 @@ footer{background:var(--ink);padding:32px 48px;display:flex;align-items:center;j
         <li><span class="chk"></span><span data-en="Priority Email Access" data-es="Acceso Prioritario por Email">Priority Email Access</span></li>
         <li><span class="chk"></span><span data-en="NIL &amp; Sponsorship Guidance" data-es="Guía de NIL y Patrocinios">NIL &amp; Sponsorship Guidance</span></li>
       </ul>
-      <div class="price-cta"><button class="btn-p btn-p-light" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})" data-en="Get VIP Access →" data-es="Obtener Acceso VIP →">Get VIP Access →</button></div>
+      <div class="price-cta"><button class="btn-p btn-p-light" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})" data-en="Get VIP Access" data-es="Obtener Acceso VIP">Get VIP Access</button></div>
     </div>
     <div class="price-card">
       <div class="price-tier" data-en="Custom" data-es="Personalizado">Custom</div>
       <div><span class="price-num" style="font-size:32px;line-height:1.25;display:inline-block;margin-top:6px">Agentic<br>Model</span></div>
-      <p class="price-desc" data-en="For organizations and serious operators ready to build an AI-powered business system custom-built around your people, process, and goals." data-es="Para organizaciones y operadores serios listos para construir un sistema de negocio con IA personalizado alrededor de tu gente, procesos y objetivos.">For organizations and serious operators ready to build an AI-powered business system custom-built around your people, process, and goals.</p>
+      <p class="price-desc" data-en="AI tools and workflows built around your organization’s team and daily work." data-es="Herramientas y flujos de trabajo con IA adaptados a tu equipo y sus tareas diarias.">AI tools and workflows built around your organization’s team and daily work.</p>
       <ul class="price-feats">
         <li><span class="chk"></span><span data-en="Everything in VIP" data-es="Todo en VIP">Everything in VIP</span></li>
-        <li><span class="chk"></span><span data-en="Custom AI Business Harness Build" data-es="Sistema de Negocio con IA Personalizado">Custom AI Business Harness Build</span></li>
-        <li><span class="chk"></span><span data-en="Orchestration → Execution → Verification" data-es="Orquestación → Ejecución → Verificación">Orchestration → Execution → Verification</span></li>
+        <li><span class="chk"></span><span data-en="Custom AI Tools and Workflows" data-es="Sistema de Negocio con IA Personalizado">Custom AI Tools and Workflows</span></li>
+        <li><span class="chk"></span><span data-en="Planning, implementation, and review" data-es="Planificación, implementación y revisión">Planning, implementation, and review</span></li>
         <li><span class="chk"></span><span data-en="1-on-1 Strategic Implementation" data-es="Implementación Estratégica 1 a 1">1-on-1 Strategic Implementation</span></li>
         <li><span class="chk"></span><span data-en="Team / Program Licensing" data-es="Licencia para Equipos / Programas">Team / Program Licensing</span></li>
         <li><span class="chk"></span><span data-en="White-Label Available" data-es="White-Label Disponible">White-Label Available</span></li>
       </ul>
-      <div class="price-cta"><button class="btn-p btn-p-outline" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})" data-en="Let's Talk →" data-es="Hablemos →">Let's Talk →</button></div>
+      <div class="price-cta"><button class="btn-p btn-p-outline" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})" data-en="Let's Talk" data-es="Hablemos">Let's Talk</button></div>
     </div>
   </div>
 </section>
@@ -935,7 +935,7 @@ footer{background:var(--ink);padding:32px 48px;display:flex;align-items:center;j
           </select>
         </div>
         <div class="fg"><label>Your Message</label><textarea id="msg" placeholder="Tell us a bit about where you are and what you're building..." required></textarea></div>
-        <button type="submit" class="btn-gold" style="width:100%;justify-content:center;padding:13px;border-radius:100px" data-en="Send Message →" data-es="Enviar Mensaje →">Send Message →</button>
+        <button type="submit" class="btn-gold" style="width:100%;justify-content:center;padding:13px;border-radius:100px" data-en="Send Message" data-es="Enviar Mensaje">Send Message</button>
       </form>
       <div class="form-success" id="fs">
         <div style="font-size:40px"></div>
@@ -970,7 +970,7 @@ function handleSubmit(e){
   fetch('/.netlify/functions/send-contact', {method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:fn,sport:sp,email:em,interest:it,message:mg})})
   .then(async function(response){var data=await response.json();if(!response.ok||!data.success)throw new Error('Delivery not confirmed');return data;})
   .then(function(){document.getElementById('cf').style.display='none';document.getElementById('fs').style.display='block';})
-  .catch(function(){btn.textContent=currentLang==='es'?'Reintentar →':'Try again →';btn.disabled=false;var note=document.getElementById('contact-error');if(!note){note=document.createElement('p');note.id='contact-error';note.setAttribute('role','alert');e.target.appendChild(note)}note.textContent=currentLang==='es'?'No pudimos confirmar el envío. Conservamos tu mensaje; intenta nuevamente.':'We could not confirm delivery. Your message is still here; please retry.';});
+  .catch(function(){btn.textContent=currentLang==='es'?'Reintentar':'Try again';btn.disabled=false;var note=document.getElementById('contact-error');if(!note){note=document.createElement('p');note.id='contact-error';note.setAttribute('role','alert');e.target.appendChild(note)}note.textContent=currentLang==='es'?'No pudimos confirmar el envío. Conservamos tu mensaje; intenta nuevamente.':'We could not confirm delivery. Your message is still here; please retry.';});
 
 }
 </script>
@@ -1021,7 +1021,7 @@ function toggleLang() {
   var portalTitle=document.getElementById('portal-title');
   if(portalTitle){portalTitle.classList.toggle('is-spanish',currentLang==='es');portalTitle.innerHTML=currentLang==='en'?'THE NEXT<br>SEASON':(window.matchMedia('(max-width:760px)').matches?'LA<br>PRÓXIMA<br>TEMPORADA':'LA PRÓXIMA<br>TEMPORADA');}
   var portalButton=document.getElementById('enterBtn');
-  if(portalButton)portalButton.innerHTML=(currentLang==='en'?'ENTER THE ARENA':'ENTRA A LA ARENA')+' <span aria-hidden="true">→</span>';
+  if(portalButton)portalButton.innerHTML=(currentLang==='en'?'ENTER THE ARENA':'ENTRA A LA ARENA')+'';
   var portal=document.getElementById('portal');
   if(portal)portal.setAttribute('aria-label',currentLang==='en'?'Athletes of Life entrance':'Entrada de Athletes of Life');
   var warpKicker=document.getElementById('arena-warp-kicker');
@@ -1087,7 +1087,7 @@ function toggleLang() {
                'Trades Path','Everyday / Career Transition','Golden Age',
                'Coaches & Trainers Partnership','Mind First — Mental Health',
                'VIP Playbook ($49/mo)','Custom Agentic Model','Just exploring'],
-      auditCta: 'Take the Audit →'
+      auditCta: 'Take the Audit'
     },
     es: {
       fn: 'Tu nombre', sp: 'Ej: Básquetbol, Negocios',
@@ -1099,7 +1099,7 @@ function toggleLang() {
                'Ruta de Oficios','Vida Cotidiana / Transición','Era Dorada',
                'Alianza Coaches y Entrenadores','Mente Primero — Salud Mental',
                'VIP Playbook ($49/mes)','Modelo Agéntico Personalizado','Solo explorando'],
-      auditCta: 'Toma el Diagnóstico →'
+      auditCta: 'Toma el Diagnóstico'
     }
   }[currentLang];
 
@@ -1235,5 +1235,5 @@ function toggleLang() {
 })();
 </script>
 <script src="/assets/entry-video.js"></script>
-<script src="/category-videos.js"></script></body>
+<script src="/category-videos.js?v=mind-first-2"></script></body>
 </html>
